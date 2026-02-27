@@ -27,9 +27,12 @@ function calMonth(bd, bm, by, cd, cm, cy) {
         }
         return cm - bm
     }
-    else if (cm < bm) {
+    else if (cm <= bm) {
         if (cd < bd) {
             return 12 - bm + cm - 1
+        }
+        else if (cd==bd && cm==bm){
+            return 0
         }
         return 12 - bm + cm
     }
